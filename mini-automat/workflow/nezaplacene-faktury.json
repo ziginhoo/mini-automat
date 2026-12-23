@@ -1,0 +1,30 @@
+{
+  "nazev": "Přehled nezaplacených faktur",
+  "kroky": [
+    {
+      "nazev": "Načti faktury",
+      "typ": "nacti-json",
+      "nastaveni": { "soubor": "data/faktury.json" }
+    },
+    {
+      "nazev": "Nech jen nezaplacené",
+      "typ": "filtruj",
+      "nastaveni": { "pole": "zaplaceno", "hodnota": false }
+    },
+    {
+      "nazev": "Dopočítej DPH",
+      "typ": "pridej-dph",
+      "nastaveni": { "sazba": 21 }
+    },
+    {
+      "nazev": "Urči prioritu",
+      "typ": "priorita",
+      "nastaveni": { "limit": 15000 }
+    },
+    {
+      "nazev": "Ulož tabulku",
+      "typ": "uloz-csv",
+      "nastaveni": { "soubor": "vystup/nezaplacene.csv" }
+    }
+  ]
+}

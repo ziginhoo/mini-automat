@@ -1,0 +1,7 @@
+[
+  { "cislo": "2026-001", "dodavatel": "Pekárna Ukázka", "castka": 4200, "zaplaceno": true },
+  { "cislo": "2026-002", "dodavatel": "Tiskárna Příklad", "castka": 12500, "zaplaceno": false },
+  { "cislo": "2026-003", "dodavatel": "Úklid Vzorek", "castka": 3150.5, "zaplaceno": false },
+  { "cislo": "2026-004", "dodavatel": "Doprava Test", "castka": 8900, "zaplaceno": true },
+  { "cislo": "2026-005", "dodavatel": "Kancelář Demo", "castka": 26400, "zaplaceno": false }
+]
