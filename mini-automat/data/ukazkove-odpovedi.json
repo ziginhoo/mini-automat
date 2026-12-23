@@ -1,0 +1,50 @@
+{
+  "faktura-01.pdf": {
+    "cislo": "2026-101",
+    "dodavatel": "Tiskárna Příklad s.r.o.",
+    "ico": "00000011",
+    "vystaveno": "2026-12-01",
+    "splatnost": "2026-12-15",
+    "zaklad": 12500,
+    "dph": 2625,
+    "celkem": 15125,
+    "mena": "CZK",
+    "poznamka": null
+  },
+  "faktura-02.pdf": {
+    "cislo": "FV-0087/26",
+    "dodavatel": "Kavárna a pekárna Demo",
+    "ico": "00000022",
+    "vystaveno": "2026-12-08",
+    "splatnost": "2027-01-05",
+    "zaklad": 4700,
+    "dph": 699,
+    "celkem": 5399,
+    "mena": "CZK",
+    "poznamka": null
+  },
+  "faktura-03.pdf": {
+    "cislo": "20260455",
+    "dodavatel": "Úklid Vzorek",
+    "ico": "00000033",
+    "vystaveno": "2026-12-10",
+    "splatnost": "2026-12-24",
+    "zaklad": 6000,
+    "dph": 1260,
+    "celkem": 7620,
+    "mena": "CZK",
+    "poznamka": null
+  },
+  "faktura-04-sken.pdf": {
+    "cislo": "77/2026",
+    "dodavatel": "Opravy Zkouška",
+    "ico": "00000044",
+    "vystaveno": "2026-12-12",
+    "splatnost": null,
+    "zaklad": 3000,
+    "dph": 630,
+    "celkem": 3630,
+    "mena": "CZK",
+    "poznamka": null
+  }
+}
