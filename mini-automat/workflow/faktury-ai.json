@@ -1,0 +1,48 @@
+{
+  "nazev": "Faktury z PDF (skutečná AI)",
+  "kroky": [
+    {
+      "nazev": "Najdi faktury v PDF",
+      "typ": "najdi-pdf",
+      "nastaveni": {
+        "slozka": "data/faktury-pdf"
+      }
+    },
+    {
+      "nazev": "Přečti faktury pomocí AI",
+      "typ": "precti-ai",
+      "nastaveni": {
+        "model": "claude-opus-5-6"
+      }
+    },
+    {
+      "nazev": "Zkontroluj údaje",
+      "typ": "zkontroluj-fakturu",
+      "nastaveni": {
+        "tolerance": 1
+      }
+    },
+    {
+      "nazev": "Ulož všechny faktury",
+      "typ": "uloz-csv",
+      "nastaveni": {
+        "soubor": "vystup/faktury-ai.csv"
+      }
+    },
+    {
+      "nazev": "Nech jen faktury ke kontrole",
+      "typ": "filtruj",
+      "nastaveni": {
+        "pole": "stav",
+        "hodnota": "ke kontrole"
+      }
+    },
+    {
+      "nazev": "Ulož seznam ke kontrole",
+      "typ": "uloz-csv",
+      "nastaveni": {
+        "soubor": "vystup/ke-kontrole-ai.csv"
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "nazev": "Faktury z PDF (ukázka bez AI)",
+  "kroky": [
+    {
+      "nazev": "Najdi faktury v PDF",
+      "typ": "najdi-pdf",
+      "nastaveni": {
+        "slozka": "data/faktury-pdf"
+      }
+    },
+    {
+      "nazev": "Přečti faktury (připravené odpovědi)",
+      "typ": "precti-ukazka",
+      "nastaveni": {
+        "odpovedi": "data/ukazkove-odpovedi.json"
+      }
+    },
+    {
+      "nazev": "Zkontroluj údaje",
+      "typ": "zkontroluj-fakturu",
+      "nastaveni": {
+        "tolerance": 1
+      }
+    },
+    {
+      "nazev": "Ulož všechny faktury",
+      "typ": "uloz-csv",
+      "nastaveni": {
+        "soubor": "vystup/faktury-ukazka.csv"
+      }
+    },
+    {
+      "nazev": "Nech jen faktury ke kontrole",
+      "typ": "filtruj",
+      "nastaveni": {
+        "pole": "stav",
+        "hodnota": "ke kontrole"
+      }
+    },
+    {
+      "nazev": "Ulož seznam ke kontrole",
+      "typ": "uloz-csv",
+      "nastaveni": {
+        "soubor": "vystup/ke-kontrole-ukazka.csv"
+      }
+    }
+  ]
+}
