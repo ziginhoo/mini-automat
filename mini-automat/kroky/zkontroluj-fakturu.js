@@ -36,12 +36,15 @@ export default function zkontrolujFakturu(polozky, nastaveni) {
 
     // 5. Upozornila AI sama na něco nejasného?
     if (faktura.poznamka) duvody.push(`poznámka: ${faktura.poznamka}`);
-
+        // 6. Faktury nad limitem vždy uvidí člověk.
+    if (faktura.celkem > nastaveni.limit) duvody.push('částka nad limit');
+    
     return {
       ...bezVzorcu(faktura),
       stav: duvody.length === 0 ? 'v pořádku' : 'ke kontrole',
       duvod: duvody.join('; '),
     };
+    
   });
 }
 

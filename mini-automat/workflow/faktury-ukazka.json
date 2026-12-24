@@ -18,9 +18,12 @@
     {
       "nazev": "Zkontroluj údaje",
       "typ": "zkontroluj-fakturu",
-      "nastaveni": {
-        "tolerance": 1
-      }
+      "nastaveni": { "tolerance": 1, "limit": 10000 }
+    },
+    {
+      "nazev": "Urči prioritu",
+      "typ": "priorita",
+      "nastaveni": { "limit": 15000 }
     },
     {
       "nazev": "Ulož všechny faktury",
