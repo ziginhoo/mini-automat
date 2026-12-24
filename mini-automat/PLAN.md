@@ -21,11 +21,11 @@ Z PDF faktur vznikne tabulka a sporné faktury jdou ke kontrole člověku. Návo
 **Část A: zdarma, s připravenými odpověďmi**
 
 - [x] Napsat kroky, recepty a čtyři vymyšlené faktury
-- [ ] Sloučit pull request a stáhnout změny k sobě (`git pull`)
-- [ ] Nainstalovat balíčky (`npm.cmd install`)
-- [ ] Spustit ukázku `workflow/faktury-ukazka.json`
-- [ ] Úkol 1: použít krok `priorita` i tady
-- [ ] Úkol 2: přidat vlastní pravidlo pro velké částky
+- [x] Sloučit pull request a stáhnout změny k sobě (`git pull`)
+- [x] Nainstalovat balíčky (`npm.cmd install`)
+- [x] Spustit ukázku `workflow/faktury-ukazka.json`
+- [x] Úkol 1: použít krok `priorita` i tady
+- [x] Úkol 2: přidat vlastní pravidlo pro velké částky
 
 **Část B: skutečná AI (placená)**
 
